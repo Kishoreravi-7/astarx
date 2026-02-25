@@ -1,0 +1,13 @@
+flask
+python-dotenv
+flask-sqlalchemy
+flask-login
+flask-cors
+requests
+pandas
+openpyxl
+fpdf
+flask-socketio
+eventlet
+pytesseract
+Pillow
